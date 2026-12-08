@@ -1,6 +1,6 @@
-# imgversus
+# imgversus – an imgsli alternative
 
-A simple image comparison tool. Drop in two or more images, click to flip between them or drag a slider, and share the link. Made as an imgsli alternative, mostly for game graphics comparisons.
+A simple image comparison tool. Drop in two or more images, click to flip between them or drag a slider, and share the link. I made it as an imgsli alternative after imgsli shut down, mostly for game graphics comparisons.
 
 **→ [imgversus.com](https://imgversus.com)**
 
