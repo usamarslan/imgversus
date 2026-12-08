@@ -2,6 +2,10 @@
 
 Every update to imgversus gets a version number and a short note here. Most updates bump the last number (1.2.1, 1.2.2, …); bigger milestones bump the middle or first one.
 
+## 1.3.3 – 2026-12-08
+
+- The site's code is about a fifth smaller now, so pages open a little quicker, especially on a slow connection. Nothing changes in how anything works.
+
 ## 1.3.2 – 2026-10-31
 
 - The homepage has two examples now, side by side: The Witcher 3 Remastered and Cyberpunk 2077, both PS5 Pro ray tracing against path tracing on PC. Each one flips on its own, and "Open full size" takes you straight to that exact pair in the full 4K comparison.
